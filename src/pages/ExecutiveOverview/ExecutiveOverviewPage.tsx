@@ -313,7 +313,7 @@ export const ExecutiveOverviewPage: React.FC = () => {
               Architecture &amp; Formulas
             </button>
             <a
-              href="https://anjali-kumari-bio.vercel.app/"
+              href="https://akbio.anjali-kumari-282k.workers.dev/"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-1 rounded-lg border border-slate-200 dark:border-slate-700 px-3 py-1.5 font-medium hover:bg-slate-50 dark:hover:bg-slate-800"

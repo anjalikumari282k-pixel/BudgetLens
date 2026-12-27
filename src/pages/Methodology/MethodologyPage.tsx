@@ -85,7 +85,7 @@ export const MethodologyPage: React.FC = () => {
 
   const githubUrl = import.meta.env.VITE_GITHUB_REPO_URL as string | undefined;
   const linkedinUrl = import.meta.env.VITE_LINKEDIN_URL as string | undefined;
-  const portfolioUrl = (import.meta.env.VITE_PORTFOLIO_URL as string | undefined) || 'https://anjali-kumari-bio.vercel.app/';
+  const portfolioUrl = (import.meta.env.VITE_PORTFOLIO_URL as string | undefined) || 'https://akbio.anjali-kumari-282k.workers.dev/';
 
   const handleDownloadImportTemplate = () => {
     exportToCsv('BudgetLens_Import_Template.csv', [

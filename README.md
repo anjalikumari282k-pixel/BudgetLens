@@ -108,7 +108,7 @@ Configured for static hosting on **Cloudflare Pages** (`npm run build` → `dist
 
 ## Author
 **Anjali Kumari** — Commercial Finance Analyst · CMA USA Candidate  
-Portfolio: https://anjali-kumari-bio.vercel.app/
+Portfolio: https://akbio.anjali-kumari-282k.workers.dev/
 
 ## License
 MIT License
