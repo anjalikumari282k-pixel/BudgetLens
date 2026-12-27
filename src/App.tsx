@@ -14,6 +14,15 @@ class ErrorBoundary extends Component<
   static getDerivedStateFromError(error: Error) {
     return { hasError: true, message: error.message };
   }
+  componentDidCatch(error: Error) {
+    if (
+      /Failed to fetch dynamically imported module|ChunkLoadError|Loading chunk/i.test(error.message) &&
+      !sessionStorage.getItem('budgetlens_chunk_reload')
+    ) {
+      sessionStorage.setItem('budgetlens_chunk_reload', '1');
+      window.location.reload();
+    }
+  }
   render() {
     if (this.state.hasError) {
       return (
