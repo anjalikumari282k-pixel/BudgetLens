@@ -62,46 +62,39 @@ const MethodologyPage = lazy(() =>
 );
 
 const LoadingSkeleton: React.FC = () => {
-  const { loadProgress, loadStatus } = useAppStore();
-  const radius = 34;
-  const circumference = 2 * Math.PI * radius;
-  const offset = circumference - (Math.min(100, Math.max(0, loadProgress)) / 100) * circumference;
+  const { isLoaded, loadStatus } = useAppStore();
+  const statusText = isLoaded ? 'Rendering interactive dashboards & charts...' : loadStatus;
 
   return (
     <div className="min-h-[60vh] flex flex-col items-center justify-center p-6 text-center">
-      <div className="relative w-24 h-24 flex items-center justify-center">
-        <svg className="w-24 h-24 -rotate-90" viewBox="0 0 80 80" aria-hidden="true">
+      <div className="relative w-16 h-16 flex items-center justify-center">
+        <svg className="w-16 h-16 animate-spin" viewBox="0 0 64 64" aria-hidden="true">
           <circle
-            cx="40"
-            cy="40"
-            r={radius}
+            cx="32"
+            cy="32"
+            r="26"
             fill="none"
             stroke="currentColor"
-            strokeWidth="6"
+            strokeWidth="5"
             className="text-slate-200 dark:text-slate-800"
           />
           <circle
-            cx="40"
-            cy="40"
-            r={radius}
+            cx="32"
+            cy="32"
+            r="26"
             fill="none"
             stroke="#2563EB"
-            strokeWidth="6"
+            strokeWidth="5"
             strokeLinecap="round"
-            strokeDasharray={circumference}
-            strokeDashoffset={offset}
-            className="transition-all duration-300"
+            strokeDasharray="110 60"
           />
         </svg>
-        <span className="absolute text-base font-bold text-slate-900 dark:text-white tabular-nums">
-          {loadProgress}%
-        </span>
       </div>
       <div className="mt-4 text-sm font-semibold text-slate-900 dark:text-white">
         Loading Aurevia Consumer Products Model
       </div>
       <div className="mt-1 text-xs text-slate-500 dark:text-slate-400">
-        {loadStatus}
+        {statusText}
       </div>
     </div>
   );

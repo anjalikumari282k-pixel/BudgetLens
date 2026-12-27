@@ -32,5 +32,3 @@ test-results/
 .DS_Store
 Thumbs.db
 
-# Local spec
-PROJECT_SPEC.md
