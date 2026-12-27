@@ -1,0 +1,62 @@
+[
+  {
+    "check": "Unique fact_sales.transaction_id",
+    "status": "PASS",
+    "detail": "122,816 rows"
+  },
+  {
+    "check": "Unique fact_financials.record_id",
+    "status": "PASS",
+    "detail": "11,340 rows"
+  },
+  {
+    "check": "Unique fact_budget.budget_id",
+    "status": "PASS",
+    "detail": "3,240 rows"
+  },
+  {
+    "check": "Valid market_id FK in fact_sales",
+    "status": "PASS",
+    "detail": "Orphans: 0"
+  },
+  {
+    "check": "Valid product_id FK in fact_sales",
+    "status": "PASS",
+    "detail": "Orphans: 0"
+  },
+  {
+    "check": "Valid customer_id FK in fact_sales",
+    "status": "PASS",
+    "detail": "Orphans: 0"
+  },
+  {
+    "check": "Positive FX rates",
+    "status": "PASS",
+    "detail": "Invalid FX rows: 0"
+  },
+  {
+    "check": "No actuals past 2026-09 cut-off",
+    "status": "PASS",
+    "detail": "Future ACT rows: 0"
+  },
+  {
+    "check": "fact_sales Gross-to-Net reconciliation",
+    "status": "PASS",
+    "detail": "Max diff: 0.000000"
+  },
+  {
+    "check": "fact_sales vs fact_financials Net Revenue (2026 YTD)",
+    "status": "PASS",
+    "detail": "Diff INR: 0.17"
+  },
+  {
+    "check": "fact_headcount vs ACC-6400 Employee Expenses",
+    "status": "PASS",
+    "detail": "Diff INR: 0.00"
+  },
+  {
+    "check": "fact_budget vs fact_financials BUD",
+    "status": "PASS",
+    "detail": "Diff INR: 0.00"
+  }
+]

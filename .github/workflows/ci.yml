@@ -1,0 +1,38 @@
+name: BudgetLens CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  validate-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Python dependencies
+        run: pip install pandas numpy duckdb openpyxl faker pytest statsmodels pyarrow
+
+      - name: Run data pipeline & SQL validation
+        run: |
+          python scripts/generate_data.py --seed 42
+          python scripts/validate_data.py
+          python scripts/run_sql.py
+          pytest tests/data/test_data_pipeline.py
+
+      - name: Install Node dependencies & test
+        run: |
+          npm ci
+          npm run lint
+          npm run test
+          npm run build

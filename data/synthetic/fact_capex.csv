@@ -1,0 +1,9 @@
+asset_id,project_name,department_id,market_id,acquisition_date,in_service_date,acquisition_cost,residual_value,useful_life_months,monthly_depreciation,scenario_id
+CAP-001,Bengaluru Biscuit Line Expansion,DEPT-MFG,MKT-IN,2023-02-01,2023-04-01,185000000.0,15000000.0,120,1416666.67,ACT
+CAP-002,Automated Cold Storage Facility,DEPT-SUP,MKT-IN,2023-07-15,2023-09-01,96000000.0,8000000.0,120,733333.33,ACT
+CAP-003,Enterprise ERP & Analytics Core,DEPT-IT,MKT-IN,2024-01-10,2024-03-01,54000000.0,0.0,60,900000.0,ACT
+CAP-004,Riyadh Regional Distribution Hub,DEPT-SUP,MKT-SA,2024-06-01,2024-08-01,72000000.0,6000000.0,120,550000.0,ACT
+CAP-005,Chocolate Tempering & Molding Line,DEPT-MFG,MKT-IN,2025-01-15,2025-03-01,128000000.0,10000000.0,120,983333.33,ACT
+CAP-006,UAE Beverage Bottling Upgrade,DEPT-MFG,MKT-AE,2025-05-01,2025-07-01,64000000.0,4000000.0,96,625000.0,ACT
+CAP-007,UK Quality & Lab Equipment,DEPT-RND,MKT-UK,2025-09-01,2025-10-01,24000000.0,2000000.0,60,366666.67,ACT
+CAP-008,AI Demand Planning & Cloud Infra,DEPT-IT,MKT-IN,2026-02-01,2026-04-01,36000000.0,0.0,48,750000.0,ACT

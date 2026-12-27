@@ -1,0 +1,25 @@
+cost_center_id,cost_center_name,department_id,market_id,responsible_manager
+CC-SLS-1,Sales — HQ & Domestic,DEPT-SLS,MKT-IN,Ananya Sharma
+CC-SLS-2,Sales — International Ops,DEPT-SLS,MKT-AE,Karan Mehta
+CC-MKT-1,Marketing — HQ & Domestic,DEPT-MKT,MKT-IN,Siddharth Nair
+CC-MKT-2,Marketing — International Ops,DEPT-MKT,MKT-AE,Divya Krishnan
+CC-FIN-1,Finance — HQ & Domestic,DEPT-FIN,MKT-IN,Nikhil Bansal
+CC-FIN-2,Finance — International Ops,DEPT-FIN,MKT-AE,Pooja Hegde
+CC-HR-1,Human Resources — HQ & Domestic,DEPT-HR,MKT-IN,Raghavendra Rao
+CC-HR-2,Human Resources — International Ops,DEPT-HR,MKT-AE,Sneha Kulkarni
+CC-IT-1,Information Technology — HQ & Domestic,DEPT-IT,MKT-IN,Varun Tiwari
+CC-IT-2,Information Technology — International Ops,DEPT-IT,MKT-AE,Meenakshi Iyer
+CC-SUP-1,Supply Chain — HQ & Domestic,DEPT-SUP,MKT-IN,Amitabh Sen
+CC-SUP-2,Supply Chain — International Ops,DEPT-SUP,MKT-AE,Deepak Verma
+CC-MFG-1,Manufacturing — HQ & Domestic,DEPT-MFG,MKT-IN,Shreya Joshi
+CC-MFG-2,Manufacturing — International Ops,DEPT-MFG,MKT-AE,Prashant Gupta
+CC-PRC-1,Procurement — HQ & Domestic,DEPT-PRC,MKT-IN,Swati Deshpande
+CC-PRC-2,Procurement — International Ops,DEPT-PRC,MKT-AE,Gaurav Mishra
+CC-RND-1,Research and Development — HQ & Domestic,DEPT-RND,MKT-IN,Nandini Menon
+CC-RND-2,Research and Development — International Ops,DEPT-RND,MKT-AE,Harishankar Pillai
+CC-ADM-1,Administration — HQ & Domestic,DEPT-ADM,MKT-IN,Ritika Kapoor
+CC-ADM-2,Administration — International Ops,DEPT-ADM,MKT-AE,Manish Saxena
+CC-LGL-1,Legal and Compliance — HQ & Domestic,DEPT-LGL,MKT-IN,Kavya Reddy
+CC-LGL-2,Legal and Compliance — International Ops,DEPT-LGL,MKT-AE,Saurabh Jain
+CC-CS-1,Customer Service — HQ & Domestic,DEPT-CS,MKT-IN,Tanvi Kulkarni
+CC-CS-2,Customer Service — International Ops,DEPT-CS,MKT-AE,Vivek Choudhary

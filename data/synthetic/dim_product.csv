@@ -1,0 +1,25 @@
+product_id,product_name,brand,category,pack_size,standard_price,standard_cost,launch_date,product_status
+SKU-001,Aurevia Butter Crunch 200g,Aurevia Classic,Biscuits and snacks,200g,85.0,41.0,2020-01-15,Active
+SKU-002,Aurevia Digestive Oats 250g,Aurevia Nutri,Biscuits and snacks,250g,110.0,54.0,2020-06-01,Active
+SKU-003,CrispBite Masala Crackers 150g,CrispBite,Biscuits and snacks,150g,65.0,31.0,2021-03-10,Active
+SKU-004,Aurevia Cashew Cookies 180g,Aurevia Classic,Biscuits and snacks,180g,120.0,58.0,2021-09-01,Active
+SKU-005,CrispBite Sea Salt Wafers 120g,CrispBite,Biscuits and snacks,120g,75.0,38.0,2022-04-12,Active
+SKU-006,Aurevia Millet Bites 160g,Aurevia Nutri,Biscuits and snacks,160g,130.0,68.0,2024-02-01,Active
+SKU-024,Aurevia Crunch Oat Cookies 200g,Aurevia Nutri,Biscuits and snacks,200g,140.0,74.0,2026-03-01,New Launch
+SKU-007,VelvetCocoa Dark 70% 100g,VelvetCocoa,Chocolate and confectionery,100g,180.0,82.0,2020-02-10,Active
+SKU-008,VelvetCocoa Hazelnut Bar 90g,VelvetCocoa,Chocolate and confectionery,90g,195.0,92.0,2021-01-20,Active
+SKU-009,VelvetCocoa Milk Truffles 150g,VelvetCocoa,Chocolate and confectionery,150g,260.0,122.0,2021-11-01,Active
+SKU-010,CaramelPop Bites 120g,CaramelPop,Chocolate and confectionery,120g,115.0,56.0,2022-07-15,Active
+SKU-011,VelvetCocoa Almond Praline 180g,VelvetCocoa,Chocolate and confectionery,180g,310.0,148.0,2023-05-01,Active
+SKU-012,MintGlow Chews 100g,CaramelPop,Chocolate and confectionery,100g,70.0,33.0,2020-08-18,Active
+SKU-013,ZestSip Mango Nectar 1L,ZestSip,Beverages,1L,135.0,69.0,2020-04-01,Active
+SKU-014,ZestSip Sparkling Lime 330ml,ZestSip,Beverages,330ml,60.0,29.0,2021-05-20,Active
+SKU-015,BrewLeaf Iced Peach Tea 500ml,BrewLeaf,Beverages,500ml,90.0,42.0,2022-03-01,Active
+SKU-016,BrewLeaf Cold Brew Coffee 250ml,BrewLeaf,Beverages,250ml,145.0,66.0,2023-08-10,Active
+SKU-017,ZestSip Mixed Berry 1L,ZestSip,Beverages,1L,150.0,79.0,2024-01-15,Active
+SKU-018,BrewLeaf Green Tea Classic 500ml,BrewLeaf,Beverages,500ml,85.0,39.0,2022-09-12,Active
+SKU-019,VitaMalt Health Drink 500g,VitaMalt,Dairy and nutrition,500g,295.0,142.0,2020-01-05,Active
+SKU-020,VitaMalt Protein Shake 250ml,VitaMalt,Dairy and nutrition,250ml,165.0,82.0,2023-02-01,Active
+SKU-021,PureDairy UHT Milk 1L,PureDairy,Dairy and nutrition,1L,95.0,56.0,2020-03-15,Active
+SKU-022,PureDairy Greek Yogurt 400g,PureDairy,Dairy and nutrition,400g,160.0,84.0,2022-11-01,Active
+SKU-023,VitaMalt Kids Nutrition 400g,VitaMalt,Dairy and nutrition,400g,270.0,130.0,2023-09-01,Active

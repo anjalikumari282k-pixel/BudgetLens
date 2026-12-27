@@ -1,0 +1,10 @@
+scenario_id,scenario_name,scenario_type,version,creation_date,as_of_date,status
+ACT,Actual,Actual,v1.0,2026-09-30,2026-09-30,Closed
+BUD,Original Budget,Budget,FY2026-Approved,2025-12-15,2026-12-31,Approved
+FCST,Latest Forecast,Forecast,LE-2026-09,2026-09-30,2026-12-31,Active
+FCST_Q1,Historical Forecast Q1,Forecast,LE-2026-03,2026-03-31,2026-12-31,Snapshot
+FCST_Q2,Historical Forecast Q2,Forecast,LE-2026-06,2026-06-30,2026-12-31,Snapshot
+BASE,Base Case,Scenario,Base-2026,2026-09-30,2026-12-31,Active
+UPSIDE,Upside Case,Scenario,Upside-2026,2026-09-30,2026-12-31,Active
+DOWNSIDE,Downside Case,Scenario,Downside-2026,2026-09-30,2026-12-31,Active
+AOP,Annual Operating Plan,Plan,AOP-2027,2026-09-30,2027-12-31,Draft

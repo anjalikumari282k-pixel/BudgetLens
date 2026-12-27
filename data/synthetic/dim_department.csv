@@ -1,0 +1,13 @@
+department_id,department_name,function,department_owner
+DEPT-SLS,Sales,Commercial,Rohan Deshmukh
+DEPT-MKT,Marketing,Commercial,Meera Nair
+DEPT-FIN,Finance,Corporate,Vikram Malhotra
+DEPT-HR,Human Resources,Corporate,Priya Subramanian
+DEPT-IT,Information Technology,Corporate,Arjun Kapoor
+DEPT-SUP,Supply Chain,Operations,Sandeep Kulkarni
+DEPT-MFG,Manufacturing,Operations,Karthik Iyer
+DEPT-PRC,Procurement,Operations,Neha Verma
+DEPT-RND,Research and Development,Innovation,Dr. Kavita Rao
+DEPT-ADM,Administration,Corporate,Sanjay Menon
+DEPT-LGL,Legal and Compliance,Corporate,Aditi Sen
+DEPT-CS,Customer Service,Commercial,Rahul Joshi

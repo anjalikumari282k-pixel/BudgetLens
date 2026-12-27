@@ -1,0 +1,14 @@
+{
+  "name": "budgetlens",
+  "compatibility_date": "2026-12-17",
+  "build": {
+    "command": "npm run build"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}

@@ -1,0 +1,6 @@
+market_id,market_name,region,country,local_currency,reporting_currency
+MKT-IN,India,South Asia,India,INR,INR
+MKT-SA,Saudi Arabia,Middle East,Saudi Arabia,SAR,INR
+MKT-AE,UAE,Middle East,United Arab Emirates,AED,INR
+MKT-UK,United Kingdom,Europe,United Kingdom,GBP,INR
+MKT-SG,Singapore,Southeast Asia,Singapore,SGD,INR

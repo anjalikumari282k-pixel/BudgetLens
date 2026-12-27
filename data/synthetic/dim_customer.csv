@@ -1,0 +1,33 @@
+customer_id,customer_name,market_id,channel,customer_segment,payment_terms,credit_limit
+CUST-001,BharatMart Hypermarkets,MKT-IN,Modern trade,Tier 1 Key Account,Net 45,85000000.0
+CUST-002,Reliance FreshMart Retail,MKT-IN,Modern trade,Tier 1 Key Account,Net 45,78000000.0
+CUST-003,Deccan Superstores Pvt Ltd,MKT-IN,Modern trade,Tier 2 Regional,Net 30,42000000.0
+CUST-004,Kaveri Kirana Distributors,MKT-IN,General trade,Tier 1 Distributor,Net 30,55000000.0
+CUST-005,Vindhya General Agencies,MKT-IN,General trade,Tier 2 Distributor,Net 30,38000000.0
+CUST-006,Ganga Wholesale Mart,MKT-IN,Wholesale,Tier 1 Wholesale,Net 60,62000000.0
+CUST-007,QuickCart India Online,MKT-IN,E-commerce,Digital Native,Net 15,48000000.0
+CUST-008,BazaarNow Commerce,MKT-IN,E-commerce,Digital Native,Net 15,36000000.0
+CUST-009,MetroServe Institutional,MKT-IN,Institutional sales,B2B Institutional,Net 60,29000000.0
+CUST-010,Narmada Trading Co.,MKT-IN,Wholesale,Tier 2 Wholesale,Net 45,31000000.0
+CUST-011,Surya Retail Chains,MKT-IN,General trade,Tier 2 Distributor,Net 30,27000000.0
+CUST-012,Indus Hospitality Supply,MKT-IN,Institutional sales,B2B Institutional,Net 45,22000000.0
+CUST-013,Al-Jazeera Hypermarkets KSA,MKT-SA,Modern trade,Tier 1 Key Account,Net 45,3200000.0
+CUST-014,Riyadh Oasis Trading,MKT-SA,General trade,Tier 1 Distributor,Net 30,2400000.0
+CUST-015,Najd Digital Souq,MKT-SA,E-commerce,Digital Native,Net 15,1900000.0
+CUST-016,Hejaz Wholesale Group,MKT-SA,Wholesale,Tier 1 Wholesale,Net 60,2100000.0
+CUST-017,Jeddah Modern Grocers,MKT-SA,Modern trade,Tier 2 Regional,Net 30,1600000.0
+CUST-018,Emirates Grand Mart,MKT-AE,Modern trade,Tier 1 Key Account,Net 45,2900000.0
+CUST-019,Gulf Pearl Distributors,MKT-AE,General trade,Tier 1 Distributor,Net 30,2100000.0
+CUST-020,DesertClick E-Retail,MKT-AE,E-commerce,Digital Native,Net 15,1700000.0
+CUST-021,Dubai Creek Wholesale,MKT-AE,Wholesale,Tier 2 Wholesale,Net 45,1500000.0
+CUST-022,Crescent Catering Supply,MKT-AE,Institutional sales,B2B Institutional,Net 60,1200000.0
+CUST-023,Albion Fine Grocers Ltd,MKT-UK,Modern trade,Tier 1 Key Account,Net 45,950000.0
+CUST-024,Thames Valley Wholesale,MKT-UK,Wholesale,Tier 1 Wholesale,Net 45,780000.0
+CUST-025,BritBasket Online,MKT-UK,E-commerce,Digital Native,Net 15,650000.0
+CUST-026,Midlands Ethnic Foods,MKT-UK,General trade,Tier 2 Distributor,Net 30,520000.0
+CUST-027,Crown Hospitality UK,MKT-UK,Institutional sales,B2B Institutional,Net 60,410000.0
+CUST-028,LionCity Supermarkets,MKT-SG,Modern trade,Tier 1 Key Account,Net 30,1100000.0
+CUST-029,Merlion Trade Pte Ltd,MKT-SG,General trade,Tier 1 Distributor,Net 30,820000.0
+CUST-030,StraitsCart Online,MKT-SG,E-commerce,Digital Native,Net 15,740000.0
+CUST-031,Marina Wholesale Hub,MKT-SG,Wholesale,Tier 2 Wholesale,Net 45,680000.0
+CUST-032,Sentosa Institutional Foods,MKT-SG,Institutional sales,B2B Institutional,Net 45,490000.0

@@ -1,0 +1,18 @@
+account_id,account_code,account_name,account_type,account_group,pnl_category,normal_balance,reporting_sign,favourable_direction,fixed_or_variable,controllable_flag
+ACC-4010,4010,Gross Sales,Revenue,Gross Revenue,Gross Sales,Credit,1,Higher,Variable,True
+ACC-4110,4110,Sales Returns,Contra-Revenue,Sales Deductions,Less: Sales Returns,Debit,-1,Lower,Variable,True
+ACC-4120,4120,Trade Discounts,Contra-Revenue,Sales Deductions,Less: Trade Discounts,Debit,-1,Lower,Variable,True
+ACC-4130,4130,Promotional Discounts,Contra-Revenue,Sales Deductions,Less: Promotional Discounts,Debit,-1,Lower,Variable,True
+ACC-4140,4140,Customer Rebates,Contra-Revenue,Sales Deductions,Less: Customer Rebates,Debit,-1,Lower,Variable,True
+ACC-5010,5010,Cost of Goods Sold,COGS,Direct Costs,Less: Cost of Goods Sold,Debit,-1,Lower,Variable,True
+ACC-6100,6100,Selling Expenses,OPEX,Commercial OPEX,Less: Selling Expenses,Debit,-1,Lower,Variable,True
+ACC-6200,6200,Marketing Expenses,OPEX,Commercial OPEX,Less: Marketing Expenses,Debit,-1,Lower,Variable,True
+ACC-6300,6300,Distribution Expenses,OPEX,Supply Chain OPEX,Less: Distribution Expenses,Debit,-1,Lower,Variable,True
+ACC-6400,6400,Employee Expenses,OPEX,People Costs,Less: Employee Expenses,Debit,-1,Lower,Fixed,True
+ACC-6500,6500,Administrative Expenses,OPEX,G&A,Less: Administrative Expenses,Debit,-1,Lower,Fixed,True
+ACC-6600,6600,Technology Expenses,OPEX,G&A,Less: Technology Expenses,Debit,-1,Lower,Fixed,True
+ACC-6700,6700,Other Operating Expenses,OPEX,G&A,Less: Other Operating Expenses,Debit,-1,Lower,Fixed,False
+ACC-7010,7010,Depreciation and Amortization,D&A,D&A,Less: Depreciation and Amortization,Debit,-1,Lower,Fixed,False
+ACC-8010,8010,Other Non-Operating Income,Non-Op Income,Non-Operating,Add: Other Non-Operating Income,Credit,1,Higher,Fixed,False
+ACC-8110,8110,Finance Costs,Non-Op Expense,Non-Operating,Less: Finance Costs,Debit,-1,Lower,Fixed,False
+ACC-9010,9010,Income Tax Expense,Tax,Income Tax,Less: Income Tax Expense,Debit,-1,Lower,Variable,False

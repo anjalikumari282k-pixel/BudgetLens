@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build outputs
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+
+# Environment & credentials
+.env
+.env.*
+!.env.example
+
+# DuckDB / temporary data artifacts
+*.duckdb.wal
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*.duckdb
+
+# Testing & logs
+coverage/
+playwright-report/
+test-results/
+.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local spec
+PROJECT_SPEC.md
